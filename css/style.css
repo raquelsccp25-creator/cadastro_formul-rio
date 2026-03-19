@@ -1,0 +1,81 @@
+:root {
+  --cor-fundo: #252850;
+  --cor-card: #f1f2f7;
+  --cor-botao: #4c8dff;
+  --cor-botao-hover: #2f6fe0;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fundo centralizado */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #252850, #2f3266);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Título fora do form */
+h1 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* Card (form) */
+form {
+  background-color: var(--cor-card);
+  padding: 40px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+form label {
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Inputs */
+form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+form input:focus {
+  border-color: var(--cor-botao);
+  box-shadow: 0 0 5px rgba(76,141,255,0.4);
+}
+
+/* Botão*/
+form button {
+  margin-top: 25px;
+  padding: 12px;
+  background-color: var(--cor-botao);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: var(--cor-botao-hover);
+  transform: translateY(-2px);
+}
